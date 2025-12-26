@@ -1,0 +1,8 @@
+# Build ollam and get ready for gpu
+docker build -t ollama-gpu .
+
+# to run ollama on gpu
+docker run -d --gpus all -p 11434:11434 -v ollama:/root/.ollama ollama-gpu
+
+# Verify it ollama process started or not
+nvidia-smi

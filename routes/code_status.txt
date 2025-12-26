@@ -1,0 +1,41 @@
+2xx — Success
+200 OK → Standard success for GET/PUT/DELETE.
+
+201 Created → Resource successfully created (POST).
+
+202 Accepted → Request accepted for async processing.
+
+204 No Content → Success but nothing to return (e.g., delete).
+
+3xx — Redirection
+301 Moved Permanently → Resource URL changed permanently.
+
+302 Found → Temporary redirect to another URL.
+
+304 Not Modified → Client’s cached version is still valid.
+
+4xx — Client Errors
+400 Bad Request → Invalid syntax or parameters in request.
+
+401 Unauthorized → Authentication needed or failed.
+
+403 Forbidden → Authenticated but no permission.
+
+404 Not Found → Resource doesn’t exist.
+
+405 Method Not Allowed → HTTP method not supported.
+
+409 Conflict → Request conflicts with current resource state.
+
+422 Unprocessable Entity → Valid request but failed validation rules.
+
+429 Too Many Requests → Rate limit exceeded.
+
+5xx — Server Errors
+500 Internal Server Error → Unexpected error in server.
+
+502 Bad Gateway → Upstream service returned invalid response.
+
+503 Service Unavailable → Server temporarily overloaded or down.
+
+504 Gateway Timeout → Upstream service didn’t respond in time.
